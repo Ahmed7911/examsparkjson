@@ -1,0 +1,22 @@
+{
+  "version": "1.0.2",
+  "updatedAt": "2026-12-14",
+  "announcement": {
+    "enabled": true,
+    "type": "join_site",
+    "title": "انضم إلى موقعنا التعليمي الجديد",
+    "message": "تم إطلاق منصتنا الجديدة التي تحتوي على شروحات إضافية وملخصات منظمة. انضم إلينا الآن!",
+    "ctaText": "الانتقال إلى الموقع",
+    "url": "https://example.com",
+    "dismissible": true
+  },
+  "appUpdate": {
+    "enabled": true,
+    "latestVersion": "1.2.0",
+    "title": "تحديث جديد متوفر للتطبيق",
+    "message": "أضفنا تحسينات على الأداء واختبارات جديدة. يُنصح بتحديث التطبيق للحصول على أفضل تجربة.",
+    "ctaText": "تحديث الآن",
+    "storeUrl": "https://expo.dev",
+    "forceUpdate": false
+  }
+}
