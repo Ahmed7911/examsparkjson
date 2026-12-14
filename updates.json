@@ -11,7 +11,7 @@
     "dismissible": true
   },
   "appUpdate": {
-    "enabled": true,
+    "enabled": false,
     "latestVersion": "1.2.0",
     "title": "تحديث جديد متوفر للتطبيق",
     "message": "أضفنا تحسينات على الأداء واختبارات جديدة. يُنصح بتحديث التطبيق للحصول على أفضل تجربة.",
