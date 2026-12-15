@@ -4,10 +4,10 @@
   "announcement": {
     "enabled": true,
     "type": "join_site",
-    "title": "انضم إلى موقعنا التعليمي الجديد",
-    "message": "تم إطلاق منصتنا الجديدة التي تحتوي على شروحات إضافية وملخصات منظمة. انضم إلينا الآن!",
-    "ctaText": "الانتقال إلى الموقع",
-    "url": "https://example.com",
+    "title": "امرحبًا بكم ",
+    "message": "أعزائى طلبة وطالبات وأولياء الأمور مرحبًا بكم فى تطبيقى الأول . يرجى مشاركة التطبيق لتعم الفائدة",
+    "ctaText": "اارسل الرابط",
+    "url": "https://drive.google.com/file/d/1MNz05OOyfm1BQP1-pxji60KKjJgv2Sfk/view?usp=drive_link",
     "dismissible": true
   },
   "appUpdate": {
